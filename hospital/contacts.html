@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Цыганская больница</title>
+    <h1>Сделал Виталий Заварницын</h1>
+    <h1>Группа И-206 в</h1>
+    <link rel="stylesheet" href="variables.css"/>
+    <link rel="stylesheet" href="base.css"/>
+    <link rel="stylesheet" href="components.css"/>
+    <link rel="stylesheet" href="layout.css"/>
+    <link rel="stylesheet" href="responsive.css"/>
+  </head>
+  <body>
+    <header>
+      <div class="container header-inner">
+        <a href="/" class="logo" style="font-weight: 700; text-decoration: none;">Клиника</a>
+        <nav>
+          <ul>
+            <li><a href="/">Главная</a></li>
+            <li><a href="doctors.html">Врачи</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <h1>Контакты</h1>
+      <section class="contact-section">
+        <div class="contact-info-col">
+          <h2>Как нас найти</h2>
+          <p><strong>Адрес:</strong> г. Челябинск, ул. Свободы, д. 10, стр. 2</p>
+          <p><strong>Телефон:</strong> <a href="tel:+79227563507">+7 (922) 756-35-07</a></p>
+          <p><strong>Email:</strong> <a href="mailto:v4950281@gmail.com">v4950281@gmail.com</a></p>
+          <p><strong>Режим работы:</strong> Пн–Пт: 08:00–20:00, Сб: 09:00–18:00, Вс: выходной</p>
+          <div class="map-wrapper">
+            <img src="../images/map-placeholder.jpg" alt="ы" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;"/>
+          </div>
+        </div>
+
+        <div class="contact-form-col">
+          <h2>Напишите нам</h2>
+          <form action="#" method="POST" novalidate>
+            <fieldset>
+              <legend>Форма обратной связи</legend>
+
+              <label for="name" style="display: block; margin-bottom: var(--spacing-xs); font-weight: 500;">Ваше имя</label>
+              <input type="text" id="name" name="name" placeholder="Иван Иванов" required />
+
+              <label for="email" style="display: block; margin-top: var(--spacing-sm); margin-bottom: var(--spacing-xs); font-weight: 500;">Email</label>
+              <input type="email" id="email" name="email" placeholder="ivan@example.com" required />
+
+              <label for="message" style="display: block; margin-top: var(--spacing-sm); margin-bottom: var(--spacing-xs); font-weight: 500;">Сообщение</label>
+              <textarea id="message" name="message" rows="5" placeholder="Расскажите, чем можем помочь..." required></textarea>
+
+              <button type="submit" class="btn" style="margin-top: var(--spacing-md);">Отправить</button>
+            </fieldset>
+          </form>
+        </div>
+      </section>
+
+      <section>
+        <h2>Часто задаваемые вопросы</h2>
+        <div class="faq-wrapper">
+          <details>
+            <summary>Можно ли танцевать чечётку в холле?</summary>
+            <p>Конечно можно, если ты президент России.</p>
+          </details>
+
+          <details>
+            <summary>Есть ли онлайн-консультации?</summary>
+            <p>Да, мы проводим онлайн-консультации. Подробности уточняйте у администратора.</p>
+          </details>
+
+          <details>
+            <summary>Какие способы оплаты доступны?</summary>
+            <p>Принимаем наличные, банковские карты, оплату по QR-коду и листиками "обязательно зелёными".</p>
+          </details>
+
+          <details>
+            <summary>Можно ли отменить запись?</summary>
+            <p>Да, отменить запись можно по телефону минимум за 24 часа до приёма.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner" style="text-align: center; padding: var(--spacing-md) 0;">
+        <p>&copy; 2026 Клиника. Все права защищены.</p>
+      </div>
+    </footer>
+  </body>
+</html>
